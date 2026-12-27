@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.adrialemany.resonode",
+      "sha256_cert_fingerprints": [
+        "CE:11:4A:26:35:F8:7A:AF:52:61:53:E4:CF:11:47:7B:53:BC:44:4D:BB:57:0B:D1:C7:E2:91:F6:41:47:88:FA",
+        "F8:28:D9:77:B9:DA:66:87:68:FB:D1:38:FF:AC:5B:6A:E4:FE:5B:DD:F5:58:F4:F7:F5:0B:99:83:5D:F3:EB:FB"
+      ]
+    }
+  }
+]
